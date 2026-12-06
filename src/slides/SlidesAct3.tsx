@@ -288,7 +288,7 @@ export const Slide09LiveDemo: React.FC = () => (
             <ExternalLink size={16} />
           </a>
           <a
-            href="http://127.0.0.1:8010/health"
+            href="http://127.0.0.1:8010/api/v1/health"
             target="_blank"
             rel="noreferrer"
             className="demo-link-btn"

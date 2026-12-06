@@ -11,7 +11,7 @@
 | **Presentación interactiva (Pitch 3+1 min)** | `http://127.0.0.1:5176/` | Teclas: `→` avanzar · `N` guion + ritmo · `T` cronómetro · `S` cambiar diseño · `F` fullscreen |
 | **Panel Web del Comprador (F09 + logo circular)** | `http://127.0.0.1:8010/` | Servido directo por FastAPI (sin CORS). Login: `recolector_demo` / PIN `1234` |
 | **Documentación interactiva API (OpenAPI/Swagger)** | `http://127.0.0.1:8010/docs` | Permite ver contratos y probar endpoints en vivo |
-| **Estado del servidor (Health Check)** | `http://127.0.0.1:8010/health` | Debe responder `{"status":"ok",...}` |
+| **Estado del servidor (Health Check)** | `http://127.0.0.1:8010/api/v1/health` | Debe responder `{"status":"ok",...}` |
 | **Catálogo real de precios (Green Way 20-sep-2026)** | `http://127.0.0.1:8010/api/v1/catalog/materials` | 8 materiales en centavos enteros |
 | **App Android del Hogar (F10 + logo circular)** | Teléfono **Infinix X6886** (ya instalada por USB) | Conecta a `http://10.168.114.238:8010` en la misma Wi-Fi. Login: `hogar_demo` / PIN `1234` |
 
@@ -40,7 +40,7 @@ HOST=0.0.0.0 make dev
 
 Verifica en el navegador o terminal que responde:
 ```bash
-curl -s http://127.0.0.1:8010/health
+curl -s http://127.0.0.1:8010/api/v1/health
 ```
 
 ### Paso B — Levantar la Presentación (puerto 5176)
