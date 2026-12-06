@@ -108,7 +108,7 @@ export const Slide01Opening: React.FC = () => (
         }}
       >
         <img
-          src="/brand/ayni-circul-stacked.svg"
+          src={`${import.meta.env.BASE_URL}brand/ayni-circul-stacked.svg`}
           alt="AYNI CIRCUL — Energía, Reciprocidad, Valor"
           style={{ width: 'min(360px, 100%)', height: 'auto', display: 'block' }}
         />

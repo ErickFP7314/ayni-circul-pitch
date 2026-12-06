@@ -195,7 +195,7 @@ export const App: React.FC = () => {
       <header className="deck-topbar">
         <div className="topbar-brand">
           <img
-            src="/brand/ayni-circul-mark.svg"
+            src={`${import.meta.env.BASE_URL}brand/ayni-circul-mark.svg`}
             alt="Ayni Circul"
             width={30}
             height={30}

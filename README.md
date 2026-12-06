@@ -2,6 +2,8 @@
 
 **Hackathon Nacional 2026 — Reto: De la basura al recurso (Santa Cruz de la Sierra, Bolivia)**
 
+🌐 **Presentación en vivo (GitHub Pages):** https://erickfp7314.github.io/ayni-circul-pitch/
+
 > *Energía · Reciprocidad · Valor* — Ayudamos a hogares de Santa Cruz a decidir en menos de 30 segundos si un residuo se vende, cuánto vale, cómo prepararlo y a quién entregarlo, comprobado con datos reales.
 
 ## Qué incluye este repositorio
