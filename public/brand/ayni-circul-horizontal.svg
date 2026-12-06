@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 100" fill="none" role="img" aria-label="AYNI CIRCUL">
+  <title>AYNI CIRCUL</title>
+  <style>
+    .ac-vortex, .ac-dots, .ac-ripple { transform-origin: 50px 50px; }
+    .ac-node-halo { transform-origin: 215.5px 50px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ac-vortex { animation: acSpin 3s linear infinite; }
+      .ac-dots { animation: acSpinRev 5s linear infinite; }
+      .ac-ripple { animation: acWave 2.2s ease-out infinite; }
+      .ac-node-halo { animation: acNodePulse 2.2s ease-out infinite; }
+    }
+    @keyframes acSpin { to { transform: rotate(360deg); } }
+    @keyframes acSpinRev { to { transform: rotate(-360deg); } }
+    @keyframes acWave {
+      0% { transform: scale(0.75); opacity: 0.78; }
+      100% { transform: scale(1.68); opacity: 0; }
+    }
+    @keyframes acNodePulse {
+      0% { transform: scale(0.8); opacity: 0.75; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ach-vg" x1="16" y1="14" x2="84" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2C6FF" />
+      <stop offset="0.5" stop-color="#9B7CFF" />
+      <stop offset="1" stop-color="#5E6AD2" />
+    </linearGradient>
+    <linearGradient id="ach-eg" x1="84" y1="16" x2="16" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AFAD0" />
+      <stop offset="0.55" stop-color="#29D89B" />
+      <stop offset="1" stop-color="#11996E" />
+    </linearGradient>
+    <linearGradient id="ach-tg" x1="233" y1="36" x2="372" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F6FC" />
+      <stop offset="0.6" stop-color="#E2DCFF" />
+      <stop offset="1" stop-color="#A8F5DC" />
+    </linearGradient>
+  </defs>
+
+  <!-- Vórtice de Valor Symbol -->
+  <g class="ac-vortex">
+    <path d="M 50 10 C 75 10, 88 30, 78 53 C 72 66, 60 66, 56 57" stroke="url(#ach-vg)" stroke-width="8.5" stroke-linecap="round" />
+    <g transform="rotate(120 50 50)">
+      <path d="M 50 10 C 75 10, 88 30, 78 53 C 72 66, 60 66, 56 57" stroke="url(#ach-eg)" stroke-width="8.5" stroke-linecap="round" />
+    </g>
+    <g transform="rotate(240 50 50)">
+      <path d="M 50 10 C 75 10, 88 30, 78 53 C 72 66, 60 66, 56 57" stroke="url(#ach-vg)" stroke-width="8.5" stroke-linecap="round" />
+    </g>
+  </g>
+  <g class="ac-dots">
+    <circle cx="50" cy="24" r="2.6" fill="#29D89B" />
+    <circle cx="72.5" cy="63" r="2.6" fill="#9B7CFF" />
+    <circle cx="27.5" cy="63" r="2.6" fill="#29D89B" />
+  </g>
+  <circle class="ac-ripple" cx="50" cy="50" r="13" stroke="#29D89B" stroke-width="2.2" />
+  <circle cx="50" cy="50" r="11" fill="url(#ach-eg)" />
+  <circle cx="50" cy="50" r="4" fill="#101522" />
+
+  <!-- Custom Geometric Vector Wordmark: AYNI • CIRCUL -->
+  <!-- AYNI -->
+  <g transform="translate(118, 37.25)" stroke="#F5F6FC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A -->
+    <path d="M 1.5 24 L 9 1.5 L 16.5 24 M 4.3 16.2 H 13.7" />
+    <!-- Y -->
+    <path transform="translate(25.5, 0)" d="M 1.5 1.5 L 8.5 12.5 L 15.5 1.5 M 8.5 12.5 V 24" />
+    <!-- N -->
+    <path transform="translate(50, 0)" d="M 2 24 V 1.5 L 15 24 V 1.5" />
+    <!-- I -->
+    <path transform="translate(74.5, 0)" d="M 2.5 1.5 V 24" />
+  </g>
+
+  <!-- Living Reciprocity Node (•) -->
+  <circle class="ac-node-halo" cx="215.5" cy="50" r="4" stroke="#29D89B" stroke-width="1.6" />
+  <circle cx="215.5" cy="50" r="3.4" fill="#29D89B" />
+
+  <!-- CIRCUL -->
+  <g transform="translate(233.5, 37.25)" stroke="url(#ach-tg)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- C -->
+    <path d="M 18.06 4.39 A 9.8 11.25 0 1 0 18.06 21.11" />
+    <!-- I -->
+    <path transform="translate(26, 0)" d="M 2.5 1.5 V 24" />
+    <!-- R -->
+    <path transform="translate(38.5, 0)" d="M 2 24 V 1.5 H 9.5 A 5.8 5.6 0 0 1 9.5 12.7 H 2 M 8.8 12.7 L 15.5 24" />
+    <!-- C -->
+    <path transform="translate(62, 0)" d="M 18.06 4.39 A 9.8 11.25 0 1 0 18.06 21.11" />
+    <!-- U -->
+    <path transform="translate(88, 0)" d="M 2 1.5 V 15.8 A 6.5 8.2 0 0 0 15 15.8 V 1.5" />
+    <!-- L -->
+    <path transform="translate(112.5, 0)" d="M 2 1.5 V 24 H 14.5" />
+  </g>
+</svg>
